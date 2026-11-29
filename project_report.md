@@ -153,7 +153,7 @@ This automatically generates 4 enterprise engineer users, 3 distinct spaces, pre
 
 ---
 
-## 4. Screenshots of Major Modules & Functionalities
+## 4. Major Modules & Functionalities
 
 | Module | Core Functionality | Screenshot Description |
 | :--- | :--- | :--- |
