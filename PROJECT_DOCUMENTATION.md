@@ -70,7 +70,7 @@ SprintFlow is engineered with an enterprise-grade decoupled monorepo structure. 
 ### 2.1 High-Level Architecture Diagram
 
 ```mermaid
-graph TD
+flowchart TD
     Client["Client (React 19 + Tailwind CSS)"]
     VercelEdge["Vercel Global Edge Network"]
     RenderServer["Render Backend (Node.js + Express)"]
@@ -78,12 +78,12 @@ graph TD
     MongoAtlas[("MongoDB Atlas Database Cluster")]
     FirebaseAuth["Firebase Authentication (Google OAuth)"]
 
-    Client -->|HTTPS Request| VercelEdge
-    Client -->|REST API Calls (Bearer JWT)| RenderServer
-    Client <-->|Bidirectional WebSockets| SocketMesh
-    Client -->|Google Single Sign-On| FirebaseAuth
-    FirebaseAuth -->|ID Token Verification| RenderServer
-    RenderServer -->|Mongoose Pool (10-50)| MongoAtlas
+    Client -->|"HTTPS Request"| VercelEdge
+    Client -->|"REST API Calls (Bearer JWT)"| RenderServer
+    Client <-->|"Bidirectional WebSockets"| SocketMesh
+    Client -->|"Google Single Sign-On"| FirebaseAuth
+    FirebaseAuth -->|"ID Token Verification"| RenderServer
+    RenderServer -->|"Mongoose Pool (10-50)"| MongoAtlas
     SocketMesh <--> RenderServer
 ```
 
